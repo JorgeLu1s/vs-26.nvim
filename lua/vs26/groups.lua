@@ -1,0 +1,93 @@
+local M = {}
+
+function M.get(palette)
+    return {
+        -- Syntax Highlighting
+        Comment = { fg = palette.comment, italic = true },
+        Constant = { fg = palette.purple },
+        String = { fg = palette.yellow },
+        Character = { fg = palette.green },
+        Number = { fg = palette.purple },
+        Boolean = { fg = palette.purple },
+        Float = { fg = palette.purple },
+        Identifier = { fg = palette.fg },
+        Function = { fg = palette.green },
+        Statement = { fg = palette.pink },
+        Conditional = { fg = palette.pink },
+        Repeat = { fg = palette.pink },
+        Label = { fg = palette.pink },
+        Operator = { fg = palette.pink },
+        Keyword = { fg = palette.pink },
+        Exception = { fg = palette.pink },
+        PreProc = { fg = palette.pink },
+        Include = { fg = palette.pink },
+        Define = { fg = palette.pink },
+        Macro = { fg = palette.pink },
+        PreCondit = { fg = palette.pink },
+        Type = { fg = palette.cyan, italic = true },
+        StorageClass = { fg = palette.pink, italic = true },
+        Structure = { fg = palette.cyan, italic = true },
+        Typedef = { fg = palette.cyan, italic = true },
+        Special = { fg = palette.orange },
+        Tag = { fg = palette.pink },
+        Delimiter = { fg = palette.fg },
+        Debug = { fg = palette.orange },
+        Underlined = { underline = true },
+        Ignore = {},
+        Error = { fg = palette.red, reverse = true },
+        Todo = { fg = palette.yellow, bg = palette.comment, bold = true },
+
+        -- Editor UI Groups
+        Normal = { fg = palette.fg, bg = palette.bg },
+        CursorLine = { bg = palette.selection },
+        Visual = { bg = palette.visual },
+        Search = { fg = palette.bg, bg = palette.yellow },
+        IncSearch = { fg = palette.bg, bg = palette.orange },
+        LineNr = { fg = palette.gutter_fg },
+        CursorLineNr = { fg = palette.fg, bold = true },
+        Pmenu = { fg = palette.fg, bg = palette.menu },
+        PmenuSel = { fg = palette.bg, bg = palette.selection },
+        PmenuSbar = { bg = palette.selection },
+        PmenuThumb = { bg = palette.gutter_fg },
+        StatusLine = { fg = palette.fg, bg = palette.black },
+        StatusLineNC = { fg = palette.gutter_fg, bg = palette.black },
+        VertSplit = { fg = palette.black },
+        TabLine = { fg = palette.gutter_fg, bg = palette.black },
+        TabLineFill = { bg = palette.black },
+        TabLineSel = { fg = palette.fg, bg = palette.bg },
+        SignColumn = { bg = palette.bg },
+        Folded = { fg = palette.comment, bg = palette.bg },
+        FoldColumn = { fg = palette.comment, bg = palette.bg },
+
+        -- Tree-sitter
+        ["@variable"] = { fg = palette.fg },
+        ["@variable.builtin"] = { fg = palette.purple, italic = true },
+        ["@parameter"] = { fg = palette.orange, italic = true },
+        ["@function.builtin"] = { fg = palette.cyan },
+        ["@property"] = { fg = palette.purple },
+        ["@field"] = { fg = palette.purple },
+        ["@tag"] = { fg = palette.pink },
+        ["@tag.delimiter"] = { fg = palette.fg },
+        ["@attribute"] = { fg = palette.green, italic = true },
+
+        -- LSP
+        LspReferenceText = { bg = palette.selection },
+        LspReferenceRead = { bg = palette.selection },
+        LspReferenceWrite = { bg = palette.selection },
+        DiagnosticError = { fg = palette.red },
+        DiagnosticWarn = { fg = palette.yellow },
+        DiagnosticInfo = { fg = palette.cyan },
+        DiagnosticHint = { fg = palette.cyan },
+        DiagnosticUnderlineError = { undercurl = true, sp = palette.red },
+        DiagnosticUnderlineWarn = { undercurl = true, sp = palette.yellow },
+        DiagnosticUnderlineInfo = { undercurl = true, sp = palette.cyan },
+        DiagnosticUnderlineHint = { undercurl = true, sp = palette.cyan },
+
+        -- GitSigns
+        GitSignsAdd = { fg = palette.green },
+        GitSignsChange = { fg = palette.yellow },
+        GitSignsDelete = { fg = palette.red },
+    }
+end
+
+return M

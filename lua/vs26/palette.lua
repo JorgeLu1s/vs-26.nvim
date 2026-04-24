@@ -1,0 +1,51 @@
+---@class Palette
+---@field bg string
+---@field fg string
+---@field selection string
+---@field comment string
+---@field red string
+---@field orange string
+---@field yellow string
+---@field green string
+---@field purple string
+---@field cyan string
+---@field pink string
+---@field bright_red string
+---@field bright_green string
+---@field bright_yellow string
+---@field bright_blue string
+---@field bright_magenta string
+---@field bright_cyan string
+---@field bright_white string
+---@field menu string
+---@field visual string
+---@field gutter_fg string
+---@field nontext string
+---@field white string
+---@field black string
+return {
+   bg = "#121314",
+   fg = "#BBBEBF",
+   selection = "#242526",
+   comment = "#8b949e",
+   red = "#ffa198",
+   orange = "#ffa657",
+   yellow = "#a5d6ff",
+   green = "#7ee787",
+   purple = "#d2a8ff",
+   cyan = "#79c0ff",
+   pink = "#ff7b72",
+   bright_red = "#f48771",
+   bright_green = "#73c991",
+   bright_yellow = "#e5ba7d",
+   bright_blue = "#57A3F8",
+   bright_magenta = "#AD80D7",
+   bright_cyan = "#3a94bc",
+   bright_white = "#FFFFFF",
+   menu = "#202122",
+   visual = "#276782",
+   gutter_fg = "#858889",
+   nontext = "#8C8C8C",
+   white = "#bfbfbf",
+   black = "#191A1B",
+}
