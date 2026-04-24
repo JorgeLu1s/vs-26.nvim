@@ -47,5 +47,6 @@ return {
    gutter_fg = "#858889",
    nontext = "#8C8C8C",
    white = "#bfbfbf",
+   off_white = "#c9d1d9",
    black = "#191A1B",
 }
